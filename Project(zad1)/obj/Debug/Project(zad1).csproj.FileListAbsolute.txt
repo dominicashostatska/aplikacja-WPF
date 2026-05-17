@@ -1,0 +1,34 @@
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).csproj.AssemblyReference.cache
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\MainWindow.g.cs
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\App.g.cs
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1)_MarkupCompile.cache
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\bin\Debug\Project(zad1).exe.config
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\bin\Debug\Project(zad1).exe
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\bin\Debug\Project(zad1).pdb
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\MainWindow.baml
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).g.resources
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\Project_zad1_.Properties.Resources.resources
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).csproj.GenerateResource.cache
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).csproj.CoreCompileInputs.cache
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).exe
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).pdb
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Dominika\source\repos\Project(zad1)\Project(zad1)\obj\Debug\Project(.46DDFD8F.Up2Date
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\bin\Debug\Project(zad1).exe.config
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\bin\Debug\Project(zad1).exe
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\bin\Debug\Project(zad1).pdb
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).csproj.AssemblyReference.cache
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\MainWindow.baml
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\MainWindow.g.cs
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\App.g.cs
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1)_MarkupCompile.cache
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).g.resources
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\Project_zad1_.Properties.Resources.resources
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).csproj.GenerateResource.cache
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).csproj.CoreCompileInputs.cache
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\Project(.46DDFD8F.Up2Date
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).exe
+C:\Users\Dominika\OneDrive\Зображення\Робочий стіл\3\project\Project(zad1)\Project(zad1)\obj\Debug\Project(zad1).pdb

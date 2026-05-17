@@ -1,0 +1,50 @@
+[
+  {
+    "City": "Reykjavík",
+    "Country": "Islandia",
+    "Description": "Kraina lodu i ognia, znana z zórz polarnych i gejzerów. Idealna baza do zwiedzania góry Kirkjufell.",
+    "ImageUrl": "/foto/islandia.png",
+    "IsFavorite": false,
+    "HeartColor": "#B0BEC5"
+  },
+  {
+    "City": "Wiedeń",
+    "Country": "Austria",
+    "Description": "Stolica muzyki i pałaców. Spaceruj po Schönbrunn i spróbuj tortu Sachera w eleganckiej kawiarni.",
+    "ImageUrl": "/foto/austria.png",
+    "IsFavorite": true,
+    "HeartColor": "#D32F2F"
+  },
+  {
+    "City": "Santa Cruz",
+    "Country": "Teneryfa",
+    "Description": "Wulkaniczna wyspa wiecznego lata. Zachwyca klifami Los Gigantes i księżycowym krajobrazem Teide.",
+    "ImageUrl": "/foto/tenerife.png",
+    "IsFavorite": false,
+    "HeartColor": "#B0BEC5"
+  },
+  {
+    "City": "Paryż",
+    "Country": "Francja",
+    "Description": "Miasto miłości z Wieżą Eiffla i Luwrem. Skosztuj świeżych croissantów nad brzegiem Sekwany.",
+    "ImageUrl": "/foto/francja.png",
+    "IsFavorite": false,
+    "HeartColor": "#B0BEC5"
+  },
+  {
+    "City": "Rzym",
+    "Country": "Włochy",
+    "Description": "Wieczne Miasto pełne antycznych ruin, takich jak Koloseum. Najlepsza pizza i lody na świecie.",
+    "ImageUrl": "/foto/rzym.png",
+    "IsFavorite": false,
+    "HeartColor": "#B0BEC5"
+  },
+  {
+    "City": "Tokio",
+    "Country": "Japonia",
+    "Description": "Neonowa metropolia łącząca tradycję samurajów z futurystyczną technologią i pysznym sushi.",
+    "ImageUrl": "/foto/japonia.png",
+    "IsFavorite": false,
+    "HeartColor": "#B0BEC5"
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "Username": "dominika",
+    "Password": "123",
+    "FavoriteCities": []
+  },
+  {
+    "Username": "domnoczka",
+    "Password": "123",
+    "FavoriteCities": []
+  },
+  {
+    "Username": "katia",
+    "Password": "123",
+    "FavoriteCities": [
+      "Reykjavík"
+    ]
+  },
+  {
+    "Username": "katia1",
+    "Password": "123",
+    "FavoriteCities": []
+  },
+  {
+    "Username": "cania",
+    "Password": "123",
+    "FavoriteCities": [
+      "Reykjavík",
+      "Wiedeń"
+    ]
+  },
+  {
+    "Username": "kris",
+    "Password": "123",
+    "FavoriteCities": [
+      "Reykjavík"
+    ]
+  },
+  {
+    "Username": "fdgg",
+    "Password": "fvgfdvfd",
+    "FavoriteCities": [
+      "Reykjavík"
+    ]
+  },
+  {
+    "Username": "rttfg",
+    "Password": "dfff",
+    "FavoriteCities": [
+      "Reykjavík",
+      "Wiedeń"
+    ]
+  },
+  {
+    "Username": "vgvh",
+    "Password": "jhbhh",
+    "FavoriteCities": []
+  },
+  {
+    "Username": "hjjnk",
+    "Password": "bjbj",
+    "FavoriteCities": []
+  }
+]
